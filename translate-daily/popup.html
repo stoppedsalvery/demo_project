@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Daily Notes</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Daily Notes</h1>
+  </header>
+  <div class="row">
+    <label>Day
+      <select id="day"></select>
+    </label>
+    <span id="count" class="muted"></span>
+  </div>
+  <div class="row buttons">
+    <button id="copy">Copy this day</button>
+    <button id="txt">Save .txt</button>
+    <button id="json">Save .json</button>
+    <button id="clear" class="danger">Clear this day</button>
+  </div>
+  <pre id="out"></pre>
+  <script src="popup.js"></script>
+</body>
+</html>
